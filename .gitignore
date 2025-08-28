@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv
+ENV/
+
+# Data files - ignore the actual data but keep directory structure
+*.jsonl
+*.jsonl.gz
+*.csv
+*.parquet
+
+# Mac OS
+.DS_Store
+
+# Local output files
+output.png
+*.png
+*.jpg
+
+# AWS
+.aws/
+*.pem
+
+# Keep inventory and config files
+!data_inventory.json
+!lifecycle-policy.json

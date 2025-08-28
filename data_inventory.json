@@ -1,0 +1,20 @@
+[
+  {
+    "category": "All_Beauty",
+    "expected_reviews": 701500,
+    "review_file_exists": true,
+    "meta_file_exists": true,
+    "review_file_size_mb": 94.44,
+    "meta_file_size_mb": 39.87,
+    "status": "ready"
+  },
+  {
+    "category": "Amazon_Fashion",
+    "expected_reviews": 2500000,
+    "review_file_exists": true,
+    "meta_file_exists": true,
+    "review_file_size_mb": 292.43,
+    "meta_file_size_mb": 224.3,
+    "status": "ready"
+  }
+]

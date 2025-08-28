@@ -1,0 +1,23 @@
+{
+    "Rules": [
+        {
+            "ID": "DeleteOldLogs",
+            "Status": "Enabled",
+            "Prefix": "logs/",
+            "Expiration": {
+                "Days": 30
+            }
+        },
+        {
+            "ID": "IntelligentTiering",
+            "Status": "Enabled",
+            "Prefix": "data/raw/",
+            "Transitions": [
+                {
+                    "Days": 0,
+                    "StorageClass": "INTELLIGENT_TIERING"
+                }
+            ]
+        }
+    ]
+}
